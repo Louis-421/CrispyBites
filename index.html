@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crispy Bites - Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fdfdfd;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(120deg, #ff9800, #e65100);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 1.2rem;
+    }
+
+    /* Menu Section */
+    .menu {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 15px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-body h2 {
+      margin: 0;
+      font-size: 1.4rem;
+      color: #e65100;
+    }
+    .card-body p {
+      flex-grow: 1;
+      margin: 10px 0;
+    }
+    .price {
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      background: #ff9800;
+      color: white;
+      padding: 10px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #e65100;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Crispy Bites</h1>
+    <p>Delicious Snacks & Drinks</p>
+  </header>
+
+  <!-- Menu Section -->
+  <section class="menu">
+    <!-- Nuggets -->
+    <div class="card">
+      <img src="Nuggets.jpg" alt="Nuggets">
+      <div class="card-body">
+        <h2>Nuggets</h2>
+        <p>Crispy golden chicken nuggets served hot and fresh.</p>
+		<p>Normal RM3 , Big RM5</p>
+        <div class="price">RM 3.00-RM5.00</div>
+        <a href="https://wa.me/601136869092?text=Hello%20Crispy%20Bites!%20I%20want%20to%20order%20Nuggets%20" 
+           class="btn" target="_blank">Order Now</a>
+      </div>
+    </div>
+
+    <!-- Fries -->
+    <div class="card">
+      <img src="Fries.jpeg" alt="Fries">
+      <div class="card-body">
+        <h2>Fries</h2>
+        <p>Golden fries with a crunchy outside and fluffy inside.</p>
+		<p>Normal RM3 , Big RM5</p>
+        <div class="price">RM 3.00-RM5.00</div>
+        <a href="https://wa.me/601136869092?text=Hello%20Crispy%20Bites!%20I%20want%20to%20order%20Fries%20" 
+           class="btn" target="_blank">Order Now</a>
+      </div>
+    </div>
+
+    <!-- Chicken Popcorn -->
+    <div class="card">
+      <img src="Chickenpopcorn.jpeg" alt="Chicken Popcorn">
+      <div class="card-body">
+        <h2>Chicken Popcorn</h2>
+        <p>Bite-sized crispy chicken popcorn perfect for snacking.</p>
+		<p>Normal RM4 , Big RM7</p>
+        <div class="price">RM4.00-RM 7.00</div>
+        <a href="https://wa.me/601136869092?text=Hello%20Crispy%20Bites!%20I%20want%20to%20order%20Chicken%20Popcorn%20" 
+           class="btn" target="_blank">Order Now</a>
+      </div>
+    </div>
+
+    <!-- Soda Drinks -->
+    <div class="card">
+      <img src="SodaDrinks.jpg" alt="Soda Drinks">
+      <div class="card-body">
+        <h2>Soda Drinks</h2>
+        <p>Refreshing cold soda to complete your meal.</p>
+        <div class="price">RM 1.00</div>
+        <a href="https://wa.me/601136869092?text=Hello%20Crispy%20Bites!%20I%20want%20to%20order%20Soda%20Drinks%20" 
+           class="btn" target="_blank">Order Now</a>
+      </div>
+    </div>
+	
+	<!-- Combo Set -->
+    <div class="card">
+      <img src="comboset.jpg" alt="Combo Set">
+      <div class="card-body">
+        <h2>Combo Set</h2>
+        <p>A perfect combo of Nuggets, Fries, Chicken Popcorn, and Soda Drink.</p>
+        <div class="price">RM 8.00</div>
+        <a href="https://wa.me/601136869092?text=Hello%20Crispy%20Bites!%20I%20want%20to%20order%20Combo%20Set%20" 
+           class="btn" target="_blank">Order Now</a>
+      </div>
+    </div>
+	
+	<!-- Chili Sauce -->
+    <div class="card">
+      <img src="Chili.jpeg" alt="Chili">
+      <div class="card-body">
+        <h2>Chili Sauce</h2>
+        <p>Upgrade your meal with delicious dipping sauces!</p>
+        <div class="price">RM 0.50</div>
+        <a href="https://wa.me/601136869092?text=Hello%20Crispy%20Bites!%20I%20want%20to%20add%20Chili%20Sauce%20" 
+           class="btn" target="_blank">Order Now</a>
+      </div>
+    </div>
+	
+	<!-- Mayonnaise Sauce -->
+    <div class="card">
+      <img src="mayo.jpg" alt="Mayonnaise">
+      <div class="card-body">
+        <h2>Mayonnaise Sauce</h2>
+        <p>Upgrade your meal with delicious dipping sauces!</p>
+        <div class="price">RM 0.50</div>
+        <a href="https://wa.me/601136869092?text=Hello%20Crispy%20Bites!%20I%20want%20to%20add%20Mayonnaise%20Sauce%20" 
+           class="btn" target="_blank">Order Now</a>
+      </div>
+    </div>
+	
+	<!-- Cheese Sauce -->
+    <div class="card">
+      <img src="cheese.jpeg" alt="Cheese">
+      <div class="card-body">
+        <h2>Cheese Sauce</h2>
+        <p>Upgrade your meal with delicious dipping sauces!</p>
+        <div class="price">RM 0.50</div>
+        <a href="https://wa.me/601136869092?text=Hello%20Crispy%20Bites!%20I%20want%20to%20add%20Cheese%20Sauce%20" 
+           class="btn" target="_blank">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Crispy Bites. All rights reserved.
+  </footer>
+
+</body>
+</html>
+
